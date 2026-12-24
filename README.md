@@ -1,34 +1,72 @@
-<<<<<<< HEAD
-### Well hello there!
+# holbertonschool-github-flow
 
-This repository is meant to provide an example for *forking* a repository on GitHub.
+A Holberton School workshop repository for practicing GitHub Flow with documents instead of code, forked from `hbtn-edu/github-collab-base`.
 
-Creating a *fork* is producing a personal copy of someone else's project. Forks act as a sort of bridge between the original repository and your personal copy. You can submit *Pull Requests* to help make other people's projects better by offering your changes up to the original project. Forking is at the core of social coding at GitHub.
+---
 
-After forking this repository, you can make some changes to the project, and submit [a Pull Request](https://github.com/octocat/Spoon-Knife/pulls) as practice.
+## Table of Contents
 
-For some more information on how to fork a repository, [check out our guide, "Forking Projects""](http://guides.github.com/overviews/forking/). Thanks! :sparkling_heart:
-=======
-# GitHub Collaboration Workshop Repository
+1. [Introduction and Context](#introduction-and-context)
+2. [Project Index](#project-index)
+3. [Repository Structure](#repository-structure)
+4. [How to Use This Repository](#how-to-use-this-repository)
+5. [Author](#author)
 
-This repository is used in a workshop focused on learning collaboration practices with Git and GitHub using a document-based workflow.
+---
 
-The goal is to simulate a small documentation project where multiple collaborators work on different documents, propose changes through branches and pull requests, review each other's work, and handle merge conflicts.
+## Introduction and Context
 
-## Project structure
+GitHub Flow is a lightweight branching workflow: each change is made on its own branch, proposed in a pull request, reviewed and then merged into `main`. This repository follows that cycle, including a merge conflict resolved locally, a changelog and version tags.
 
-All editable content for this workshop lives in the `docs/` directory:
+My goal for this project was to better understand GitHub Flow and how developers work together on shared repositories. I wanted to practice managing branches, creating pull requests, and resolving merge conflicts. These skills will help me become a more confident and organized software engineer.
 
-- `docs/introduction.md` — Introduction to the fictional project and its purpose.
-- `docs/history.md` — History and important milestones of the project.
-- `docs/collaboration.md` — Notes about how collaboration is expected to work in this project.
-- `docs/workflow-overview.md` — High-level description of how changes are typically proposed and merged.
 
-Participants in the workshop will:
+---
 
-- Create feature branches for specific document changes.
-- Edit these documents in a controlled way.
-- Open pull requests and review each other's work.
-- Resolve merge conflicts when they appear.
-- Tag and release specific versions of the documentation.
->>>>>>> upstream/main
+## Project Index
+
+| File | Summary | Skills practiced |
+| --- | --- | --- |
+| [introduction.md](./docs/introduction.md) | Introduces the documentation project | Branches, pull requests |
+| [history.md](./docs/history.md) | History of the project | Branches, review |
+| [collaboration.md](./docs/collaboration.md) | How collaboration is expected to work | Merge conflict resolution |
+| [workflow-overview.md](./docs/workflow-overview.md) | How changes are proposed and merged | GitHub Flow |
+| [CHANGELOG.md](./CHANGELOG.md) | What changed in each version | Semantic versioning |
+| [index.html](./index.html) | Web page included in the repository | HTML |
+| [styles.css](./styles.css) | Stylesheet | CSS |
+
+---
+
+## Repository Structure
+
+```text
+holbertonschool-github-flow/
+├── README.md                  # You are here
+├── CHANGELOG.md               # Version notes
+├── index.html                 # Web page
+├── styles.css                 # Stylesheet
+└── docs/
+    ├── collaboration.md       # Collaboration guidelines
+    ├── history.md             # Project history
+    ├── introduction.md        # Project introduction
+    └── workflow-overview.md   # Workflow steps
+```
+
+---
+
+## How to Use This Repository
+
+```bash
+git clone https://github.com/leanieves29/holbertonschool-github-flow.git
+cd holbertonschool-github-flow
+```
+
+Start with [introduction.md](./docs/introduction.md), then read [workflow-overview.md](./docs/workflow-overview.md).
+
+---
+
+## Author
+
+**Lea** · [GitHub: leanieves29](https://github.com/leanieves29)
+
+Holberton School · Full-Stack Software Engineering
